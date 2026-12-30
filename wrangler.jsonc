@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "react-pub-map",
+  "compatibility_date": "2026-12-30",
+  // Static-only Worker: no script, Cloudflare serves the Vite build directly
+  "assets": {
+    "directory": "./build",
+    "not_found_handling": "single-page-application"
+  }
+}

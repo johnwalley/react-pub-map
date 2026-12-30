@@ -7,7 +7,7 @@ export default defineConfig({
     port: 3000,
   },
   build: {
-    // Netlify publishes this directory
+    // Cloudflare Workers serves this directory (see wrangler.jsonc)
     outDir: "build",
   },
   test: {

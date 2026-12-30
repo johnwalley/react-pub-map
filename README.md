@@ -11,7 +11,8 @@ Requires the Node version in `.nvmrc` (`nvm use`).
 - `npm install`
 - `npm start` – dev server on http://localhost:3000
 - `npm test` – run tests with Vitest
-- `npm run build` – production build to `build/` (deployed by Netlify)
+- `npm run build` – production build to `build/` (deployed to Cloudflare Workers)
+- `npm run deploy` – build and deploy with Wrangler
 
 ## Updating the map
 
